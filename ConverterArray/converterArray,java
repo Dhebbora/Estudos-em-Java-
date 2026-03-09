@@ -1,0 +1,43 @@
+import java.util.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        int[] numeros = {1,2,3,4,5,6,7,8,9,10};
+
+        invertido(numeros);
+
+        System.out.println(Arrays.toString(numeros));
+    }
+
+    public static void invertido(int[] numeros){
+
+        int inicio = 0;
+        System.out.println("Inicio = " + inicio);
+
+        int fim = numeros.length - 1;
+        System.out.println("Fim = " + fim);
+
+        System.out.println("------------------------------");
+
+        while(inicio < fim){
+
+            System.out.println("Inicio é = " + inicio + " | fim é = " + fim);
+
+            int temp = numeros[inicio];
+            System.out.println("Troca: " + temp + " com " + numeros[inicio]);
+
+            numeros[inicio] = numeros[fim];
+            System.out.println("Troca: " + numeros[inicio] + " com " + numeros[fim]);
+            numeros[fim] = temp;
+            System.out.println("Troca: " + numeros[fim] + " com " + temp);
+
+            inicio++;
+            System.out.println("Novo inicio = " + inicio);
+
+            fim--;
+            System.out.println("Novo fim = " + fim);
+        }
+    }
+}
